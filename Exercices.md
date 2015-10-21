@@ -12,9 +12,11 @@ Sur Mac OS X, double-cliquez sur le fichier `.zip`. Sur Windows, faîtes un clic
 
 Ouvrez RStudio, puis sélectionnez, dans le menu “Session”, l'item “Set Working Directory”, puis “Choose Directory”. Dans la fenêtre qui s'ouvre, sélectionnez le dossier que vous venez de placer sur votre Bureau.
 
+> __Note :__ sur Windows, le dossier apparaîtra vide dans la fenêtre de sélection, même s'il ne l'est pas. Sélectionnez-le quand même.
+
 # 4. Ouvrez le script d'analyse de l'exercice
 
-Dans l'onglet “Files” en bas à droite de votre écran de travail RStudio, cliquez sur le fichier se terminant par `.r`. Un script d'analyse s'ouvrira en haut à gauche de votre écran.
+Dans l'onglet “Files” en bas à droite de votre écran de travail RStudio, cliquez sur le nom du fichier se terminant par `.r`. Un script d'analyse s'ouvrira en haut à gauche de votre écran.
 
 ---
 
