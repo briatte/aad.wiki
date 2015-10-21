@@ -20,9 +20,11 @@ Dans l'onglet “Files” en bas à droite de votre écran de travail RStudio, c
 
 ---
 
-Une fois que vous avez accompli ces quatre étapes, votre écran de travail ressemblera à ceci :
+Une fois ces quatre étapes accomplies, votre écran de travail ressemblera à ceci :
 
 
 ![](http://i.imgur.com/lZZZ8yv.png)
 
 Pour exécuter du code, il vous suffira désormais de sélectionner les lignes requises dans le script d'analyse, puis d'appuyer sur `Ctrl-Entrée`.
+
+Pour “nettoyer” votre console et gagner en lisibilité, appuyez sur `Ctrl-L` pour en effacer tout le texte.
