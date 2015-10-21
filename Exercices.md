@@ -1,4 +1,4 @@
-Les exercices du cours (et son examen final) utilisent tous la même routine technique, résumée ci-dessous.
+Les exercices du cours (et son examen final) utilisent tous la même routine technique, résumée ci-dessous. Cette routine sera pratiquée à chaque séance du cours à partir de la seconde.
 
 # 1. Téléchargez les fichiers de l'exercice
 
@@ -22,9 +22,23 @@ Dans l'onglet “Files” en bas à droite de votre écran de travail RStudio, c
 
 Une fois ces quatre étapes accomplies, votre écran de travail ressemblera à ceci :
 
-
 ![](http://i.imgur.com/lZZZ8yv.png)
 
 Pour exécuter du code, il vous suffira désormais de sélectionner les lignes requises dans le script d'analyse, puis d'appuyer sur `Ctrl-Entrée`.
 
 Pour “nettoyer” votre console et gagner en lisibilité, appuyez sur `Ctrl-L` pour en effacer tout le texte.
+
+# Conseils d'exécution
+
+Un script d'analyse s'exécute de la ligne 1 à la dernière ligne. Les lignes commençant par `#` (symbole “dièse”) sont des commentaires que vous pouvez lire pour mieux comprendre le script.
+
+Il y a plusieurs manière d'exécuter un script :
+
+1. Exécuter toutes les lignes en une seule fois : sélectionnez toutes les lignes du script avec `Cmd-A` (Mac OS X) ou `Ctrl-A` (Windows), puis exécutez avec `Ctrl-Entrée`.
+2. Exécutez un bloc de code après l'autre : en classe, les scripts seront exécutés en plusieurs fois—par exemple, lignes 1 à 15, puis lignes 16 à 30, etc.
+
+Lorsque vous exécutez du code, celui-ci est reproduit dans votre Console, suivi de ses résultats.
+
+__Si vous avez accidentellement endommagé votre script d'analyse__ (par exemple en appuyant sur `Entrée` au lieu d'appuyer sur `Ctrl-Entrée`, vous pouvez annuler cette modification en appuyant sur `Cmd-Z` (Mac OS X) ou `Ctrl-Z` (Windows), ou en re-téléchargeant les fichiers de l'exercice.
+
+__Si vous avez besoin de corriger une erreur ou de reproduire un résultat__, ré-exécutez votre script depuis le début : par exemple, si vous avez besoin de reproduire à nouveau le résultat de la ligne 77 du script, sélectionnez les lignes 1 à 77, puis appuyez sur `Ctrl-Entrée` pour reproduire l'analyse jusqu'à cette ligne.
