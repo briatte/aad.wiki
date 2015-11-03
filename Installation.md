@@ -75,14 +75,14 @@ The downloaded binary packages are in
 
 Pour vérifier que l'installation des extensions s'est bien déroulée, exécutez les lignes de code suivantes depuis la Console de RStudio :
 
-```r
+```R
 library(ggplot2)
 library(survey)
 ```
 
 Aucun message commençant par "Error" ou "Erreur" ne devrait s'afficher. Si c'est le cas, suivez la “procédure de secours” vue en cours, en exécutant toutes les lignes de code ci-dessous : 
 
-```
+```R
 install_package <- function(x) {
   
   if (!require(x, character.only = TRUE, quietly = TRUE)) {
