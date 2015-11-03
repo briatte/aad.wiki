@@ -1,1 +1,1 @@
-L'examen final des travaux dirigés est un exercice d'analyse de [données d'enquête](http://www.europeansocialsurvey.org/) à partir de R et Rstudio. L'exercice sera similaire aux exercices effectués à chaque séance de cours.
+L'examen final des travaux dirigés est un exercice d'analyse de [données d'enquête](http://www.europeansocialsurvey.org/) à partir de R et Rstudio. L'exercice est parfaitement similaire aux exercices effectués à chaque séance de cours. Il est à effectuer en binôme.
