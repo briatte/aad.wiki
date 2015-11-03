@@ -97,7 +97,7 @@ install_package <- function(x) {
 }
 
 p = c("plyr", "digest", "grid", "gtable", "reshape2",
-      "scales", "proto", "MASS", "ggplot2", "survey", "asdasf")
+      "scales", "proto", "MASS", "ggplot2", "survey")
 
 for (i in p) {
   install_package(i)
