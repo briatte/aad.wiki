@@ -49,7 +49,7 @@ L'extension [ggplot2](http://ggplot2.org/) sert à produire des graphiques stand
 Installez l'extension en exécutant la ligne de code suivante depuis la Console de RStudio :
 
 ```R
-install.packages("ggplot2", dependencies = TRUE)
+install.packages("ggplot2")
 ```
 
 ## `survey`
@@ -59,7 +59,7 @@ L'extension [survey](http://r-survey.r-forge.r-project.org/survey/) sert à anal
 Installez l'extension en exécutant la ligne de code suivante depuis la Console de RStudio :
 
 ```R
-install.packages("survey", dependencies = FALSE)
+install.packages("survey")
 ```
 
 ## Vérification
@@ -71,4 +71,35 @@ Lorsque l'extension `ggplot2` ou `survey` aura terminé de s'installer, le derni
 ```
 The downloaded binary packages are in
 	/var/folders/_y/hcg241z54sb9b2806jh1fvrw0000gn/T//Rtmpzl2uxl/downloaded_packages
+```
+
+Pour vérifier que l'installation des extensions s'est bien déroulée, exécutez les lignes de code suivantes depuis la Console de RStudio :
+
+```r
+library(ggplot2)
+library(survey)
+```
+
+Aucun message commençant par "Error" ou "Erreur" ne devrait s'afficher. Si c'est le cas, suivez la “procédure de secours” vue en cours, en exécutant toutes les lignes de code ci-dessous : 
+
+```
+install_package <- function(x) {
+  
+  if (!require(x, character.only = TRUE, quietly = TRUE)) {
+    cat("Installation de", x, "en cours...\n")
+    try(install.packages(x, type = "binary", quiet = TRUE))
+  }
+  
+  if (require(x, character.only = TRUE, quietly = TRUE)) {
+    cat("Installation de", x, "réussie.\n")
+  }
+  
+}
+
+p = c("plyr", "digest", "grid", "gtable", "reshape2",
+      "scales", "proto", "MASS", "ggplot2", "survey", "asdasf")
+
+for (i in p) {
+  install_package(i)
+}
 ```
