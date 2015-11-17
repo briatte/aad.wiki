@@ -2,7 +2,9 @@ Cette page résume les trois procédures d'installation requises pour pouvoir re
 
 Vous aurez besoin, pour ce cours, d'un ordinateur portable équipé d'une version relativement récente de Linux, Mac OS X, ou Windows. Veillez à amener votre ordinateur avec au moins deux heures d'autonomie batterie à chaque cours.
 
-Vous aurez besoin d'au moins un ordinateur remplissant ces conditions pour former votre binôme d'examen. Assurez-vous que cet ordinateur dispose d'au moins 2 Go d'espace-disque libre avant de suivre les procédures d'installation ci-dessous.
+> __Note :__ les “tablettes” et les “mini-PC” ne peuvent pas faire fonctionner les logiciels de ce cours.
+
+Vous aurez besoin d'au moins un ordinateur remplissant ces conditions à l'intérieur de votre binôme d'examen. Assurez-vous que cet ordinateur dispose d'au moins 2 Go d'espace-disque libre avant de suivre les procédures d'installation ci-dessous.
 
 # 1. R
 
@@ -35,6 +37,14 @@ Une fois l'installation terminée, faîtes glisser RStudio dans votre Dock (Mac 
 Ouvrez RStudio. Dans le menu “Tools”, sélectionnez l'item “Global Options” pour accéder aux préférences du programme. Modifiez ces préférences de manière à obtenir la même configuration que dans l'encadré ci-dessous :
 
 ![](http://i.imgur.com/FUjvtuN.png)
+
+## Réglage de la langue
+
+Sur Mac OS X, si RStudio affiche un message évoquant un problème de "locale" à chaque fois que vous l'ouvrez, exécutez la ligne suivante pour faire disparaître ces messages :
+
+```R
+system("defaults write org.R-project.R force.LANG en_US.UTF-8")
+```
 
 # 3. Extensions `ggplot2` et `survey`
 
