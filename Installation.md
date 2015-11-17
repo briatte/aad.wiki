@@ -40,7 +40,7 @@ Ouvrez RStudio. Dans le menu “Tools”, sélectionnez l'item “Global Options
 
 ## Réglage de la langue
 
-Sur Mac OS X, si RStudio affiche un message évoquant un problème de "locale" à chaque fois que vous l'ouvrez, exécutez la ligne suivante pour faire disparaître ces messages :
+Sur Mac OS X, si RStudio affiche un ou plusieurs message(s) évoquant un problème de “_locale_” à chaque fois que vous l'ouvrez, exécutez la ligne suivante depuis la Console :
 
 ```R
 system("defaults write org.R-project.R force.LANG en_US.UTF-8")
@@ -56,7 +56,7 @@ Le langage R est modulable : il est possible d'étendre ses fonctionnalités en 
 
 L'extension [ggplot2](http://ggplot2.org/) sert à produire des graphiques standardisés au moyen d'une syntaxe particulière, que l'on appelle une “grammaire graphique”.
 
-Installez l'extension en exécutant la ligne de code suivante depuis la Console de RStudio :
+Installez l'extension en exécutant la ligne de code suivante depuis la Console :
 
 ```R
 install.packages("ggplot2")
@@ -66,7 +66,7 @@ install.packages("ggplot2")
 
 L'extension [survey](http://r-survey.r-forge.r-project.org/survey/) sert à analyser des données d'enquête construites au moyen de procédures d'échantillonnage complexes.
  
-Installez l'extension en exécutant la ligne de code suivante depuis la Console de RStudio :
+Installez l'extension en exécutant la ligne de code suivante depuis la Console :
 
 ```R
 install.packages("survey")
@@ -83,7 +83,7 @@ The downloaded binary packages are in
 	/var/folders/_y/hcg241z54sb9b2806jh1fvrw0000gn/T//Rtmpzl2uxl/downloaded_packages
 ```
 
-Pour vérifier que l'installation des extensions s'est bien déroulée, exécutez les lignes de code suivantes depuis la Console de RStudio :
+Pour vérifier que l'installation des extensions s'est bien déroulée, exécutez les lignes de code suivantes depuis la Console :
 
 ```R
 library(ggplot2)
